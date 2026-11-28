@@ -44,7 +44,7 @@ async function cacheEntries() {
   if (existingEntries.length === 0) {
     const res = await fetchScholarship();
     const data = res["results"];
-    if(Array.isArray(data)) throw new Error("Unexpected API response shape")
+    if(!Array.isArray(data)) throw new Error("Unexpected API response shape")
       try{
     localStorage.setItem(ALL_SCHOLARSHIPS_KEY, JSON.stringify(data));
   }
