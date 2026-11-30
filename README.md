@@ -2,7 +2,7 @@
 
 A web app that helps students find funding opportunities. Browse scholarships, grants, fellowships and prizes, narrow them down by type and personal eligibility, save the ones you like, and open a detail page with award, deadline and eligibility information.
 
-**Demo video:** https://youtu.be/yuSzRnknfAM
+**Demo video:** https://canva.link/28xbwxrtg2iqf5l
 **Live site:** [umutesim.tech](https://www.umutesim.tech/)
 
 The data comes from the [Open Scholarships API](https://rapidapi.com/chrismoore044/api/open-scholarships) on RapidAPI, built by Chris Moore ([GitHub](https://github.com/Grudged/open-scholarships)).
